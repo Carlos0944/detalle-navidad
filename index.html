@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Navidad 🎄</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="snow"></canvas>
+
+  <main class="container">
+    <!-- Pantalla inicial -->
+    <div id="intro-card" class="card">
+      <div class="icon">🎁</div>
+      <h1>Tienes un detalle navideño</h1>
+      <p>Toca el botón para abrirlo</p>
+      <button id="open-btn">Abrir mensaje</button>
+    </div>
+
+    <!-- Tarjeta con el mensaje final -->
+    <div id="message-card" class="card hidden">
+      <div class="icon">✨🎄✨</div>
+      <h2>¡Feliz Navidad Abigail!</h2>
+      <p class="dedication">
+        Que esta Navidad esté llena de paz, buenos momentos y mucha alegría para ti y tu familia. 
+        Te deseo lo mejor hoy y siempre.
+      </p>
+   <span class="signature">— Con todo mi cariño, Carlos Chorlango</span>
+    </div>
+  </main>
+  <audio id="bg-music" src="musica-navidad.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+  <footer class="made-by">2026</footer>
+</body>
+</html>

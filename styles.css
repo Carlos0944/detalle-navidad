@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #7ec8e3 0%, #cceeff 65%, #ffffff 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 20px;
+}
+
+#snow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 400px;
+}
+
+.card {
+  background: rgba(15, 35, 66, 0.78);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 20px;
+  padding: 36px 26px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(15, 35, 66, 0.25);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+.icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+h1, h2 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+  color: #ffd166;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #f8fafc;
+  margin-bottom: 24px;
+}
+
+.dedication {
+  font-size: 1.05rem;
+  margin-bottom: 20px;
+}
+
+.signature {
+  display: block;
+  font-size: 0.9rem;
+  color: #ffd166;
+  font-style: italic;
+}
+
+button {
+  background: linear-gradient(135deg, #e63946, #c1121f);
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(230, 57, 70, 0.4);
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.card-animate {
+  animation: fadeInUp 0.7s ease forwards;
+}
+.made-by {
+  position: fixed;
+  bottom: 10px;
+  right: 16px;
+  z-index: 3;
+  font-size: 0.78rem;
+  color: rgba(30, 41, 59, 0.7);
+  pointer-events: none;
+}
