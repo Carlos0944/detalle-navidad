@@ -124,44 +124,35 @@ button:hover {
 @media (max-width: 600px) {
   body {
     min-height: 100dvh;
-    align-items: flex-start;
+    align-items: center;
     justify-content: center;
-    padding-top: 24px;
-    padding-bottom: 24px;
+    padding: 20px;
   }
 
-  .container {
-    max-width: 360px;
+  /* La tarjeta inicial se mantiene centrada como antes */
+  #intro-card {
+    margin-top: 0;
   }
 
-  .card {
-    padding: 22px 18px;
-    border-radius: 18px;
+  /* Solo la tarjeta del mensaje sube un poco para despejar la parte inferior */
+  #message-card {
+    margin-top: -22px;
+    padding: 24px 20px;
   }
 
-  .icon {
-    font-size: 2.3rem;
+  #message-card .icon {
+    font-size: 2.4rem;
     margin-bottom: 10px;
   }
 
-  h1, h2 {
-    font-size: 1.35rem;
-    margin-bottom: 8px;
+  #message-card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
   }
 
-  p {
-    font-size: 0.92rem;
-    line-height: 1.45;
+  #message-card .dedication {
+    font-size: 0.96rem;
+    line-height: 1.5;
     margin-bottom: 14px;
-  }
-
-  .dedication {
-    font-size: 0.95rem;
-    margin-bottom: 12px;
-  }
-
-  button {
-    padding: 10px 22px;
-    font-size: 0.92rem;
   }
 }
