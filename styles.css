@@ -136,7 +136,7 @@ button:hover {
 
   /* Solo la tarjeta del mensaje sube un poco para despejar la parte inferior */
   #message-card {
-    margin-top: -22px;
+    margin-top: -60px;
     padding: 24px 20px;
   }
 
