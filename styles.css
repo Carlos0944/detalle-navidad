@@ -94,6 +94,7 @@ button:hover {
   transform: translateY(-2px);
   box-shadow: 0 8px 20px rgba(230, 57, 70, 0.4);
 }
+
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -108,6 +109,7 @@ button:hover {
 .card-animate {
   animation: fadeInUp 0.7s ease forwards;
 }
+
 .made-by {
   position: fixed;
   bottom: 10px;
@@ -116,4 +118,50 @@ button:hover {
   font-size: 0.78rem;
   color: rgba(30, 41, 59, 0.7);
   pointer-events: none;
+}
+
+/* Ajuste exclusivo para pantallas móviles (iPhone y similares) */
+@media (max-width: 600px) {
+  body {
+    min-height: 100dvh;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+
+  .container {
+    max-width: 360px;
+  }
+
+  .card {
+    padding: 22px 18px;
+    border-radius: 18px;
+  }
+
+  .icon {
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+  }
+
+  h1, h2 {
+    font-size: 1.35rem;
+    margin-bottom: 8px;
+  }
+
+  p {
+    font-size: 0.92rem;
+    line-height: 1.45;
+    margin-bottom: 14px;
+  }
+
+  .dedication {
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+  }
+
+  button {
+    padding: 10px 22px;
+    font-size: 0.92rem;
+  }
 }
